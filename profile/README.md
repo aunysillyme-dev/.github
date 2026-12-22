@@ -12,6 +12,12 @@ I'm [Auny](https://github.com/aunysillyme). This is where I share the agent skil
 
 ## <img src="assets/section-tools.svg" alt="01 / Systems & tools" width="550" height="40">
 
+### [aurascribe](https://github.com/aunysillyme-dev/aurascribe)
+
+Fast Rust audio and video transcription CLI, MCP server, and 4-platform agent plugin powered by Gemini Transcribe 1: automatic 14-minute chunked speaker diarization, clean grouped Markdown, and portable SQLite hybrid search.
+
+[Source & install](https://github.com/aunysillyme-dev/aurascribe#readme) · [Releases](https://github.com/aunysillyme-dev/aurascribe/releases)
+
 ### [aunx-decompose](https://github.com/aunysillyme-dev/aunx-decompose)
 
 Split a task into the smallest checkable units and parallel waves before any agent starts. One skill with plugins for Claude Code, Codex, Gemini CLI, Cursor, Copilot CLI, OpenCode and Qwen Code, and a checker that rejects bad plans.
