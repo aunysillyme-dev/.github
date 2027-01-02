@@ -18,6 +18,12 @@ Fast Rust audio and video transcription CLI, MCP server, and 4-platform agent pl
 
 [Source & install](https://github.com/aunysillyme-dev/aurascribe#readme) · [Releases](https://github.com/aunysillyme-dev/aurascribe/releases)
 
+### [AuraColor 4K](https://github.com/aunysillyme-dev/auracolor-4k)
+
+Browser image editor that corrects a color cast, compares the change pixel by pixel, and saves a full-resolution or 4K PNG. It works offline in one HTML file and has a TypeScript plugin API.
+
+[Open the editor](https://auracolor.aunysillyme.dev/) · [Source & install](https://github.com/aunysillyme-dev/auracolor-4k#readme) · [Releases](https://github.com/aunysillyme-dev/auracolor-4k/releases)
+
 ### [aunx-decompose](https://github.com/aunysillyme-dev/aunx-decompose)
 
 Split a task into the smallest checkable units and parallel waves before any agent starts. One skill with plugins for Claude Code, Codex, Gemini CLI, Cursor, Copilot CLI, OpenCode and Qwen Code, and a checker that rejects bad plans.
