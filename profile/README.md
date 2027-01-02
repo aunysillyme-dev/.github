@@ -14,9 +14,9 @@ I'm [Auny](https://github.com/aunysillyme). This is where I share the agent skil
 
 ### [aurascribe](https://github.com/aunysillyme-dev/aurascribe)
 
-Fast Rust audio and video transcription CLI, MCP server, and 4-platform agent plugin powered by Gemini Transcribe 1: automatic 14-minute chunked speaker diarization, clean grouped Markdown, and portable SQLite hybrid search.
+Free, open-source transcription with your own Gemini API key: speaker-named transcripts, synced song lyrics, audio Q&A, and local SQLite search. Drop in audio, video, a YouTube link, or a recorded X Space, and work in the web app, the Rust CLI, or an MCP server.
 
-[Source & install](https://github.com/aunysillyme-dev/aurascribe#readme) · [Releases](https://github.com/aunysillyme-dev/aurascribe/releases)
+[Open the web app](https://aurascribe.aunysillyme.dev) · [Source & install](https://github.com/aunysillyme-dev/aurascribe#readme) · [Releases](https://github.com/aunysillyme-dev/aurascribe/releases)
 
 ### [AuraColor 4K](https://github.com/aunysillyme-dev/auracolor-4k)
 
